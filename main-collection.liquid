@@ -1,0 +1,2 @@
+<section class="wrap row stack"><h1>{{ collection.title | escape }}</h1>{{ collection.description }}{% paginate collection.products by 24 %}<div class="items">{% for item in collection.products %}{% render 'product-card', item: item %}{% else %}<a href="{{ routes.root_url }}#visit">Shop directly with the makers</a>{% endfor %}</div>{% if paginate.pages > 1 %}{{ paginate | default_pagination }}{% endif %}{% endpaginate %}</section>
+{% schema %}{"name":"Collection products","settings":[]}{% endschema %}

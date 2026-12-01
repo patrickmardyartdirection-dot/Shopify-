@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "settings": {}
+    }
+  },
+  "order": [
+    "footer"
+  ],
+  "type": "footer",
+  "name": "Footer"
+}

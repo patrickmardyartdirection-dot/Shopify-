@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "page": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "drops": {
+      "type": "drops",
+      "settings": {}
+    }
+  },
+  "order": [
+    "page",
+    "drops"
+  ]
+}

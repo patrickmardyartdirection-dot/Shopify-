@@ -1,0 +1,5 @@
+{% if menu.links.size > 0 %}
+{% for link in menu.links %}{% if link.links.size > 0 %}<details><summary>{{ link.title | escape }}</summary><a href="{{ link.url }}">{{ link.title | escape }} overview</a>{% for child in link.links %}<div><a href="{{ child.url }}">{{ child.title | escape }}</a></div>{% endfor %}</details>{% else %}<a href="{{ link.url }}"{% if link.current %} aria-current="page"{% endif %}>{{ link.title | escape }}</a>{% endif %}{% endfor %}
+{% else %}
+<a href="{{ routes.root_url }}#makers">Makers</a><a href="{{ routes.root_url }}#drops">Shop the edit</a><a href="{{ routes.root_url }}#missions">Explore</a><a href="{{ routes.root_url }}#hosts">Choose your host</a><a href="{{ routes.root_url }}#crew">The Crew</a>
+{% endif %}

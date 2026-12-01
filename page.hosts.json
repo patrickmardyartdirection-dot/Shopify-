@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "page": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "hosts": {
+      "type": "hosts",
+      "settings": {}
+    }
+  },
+  "order": [
+    "page",
+    "hosts"
+  ]
+}

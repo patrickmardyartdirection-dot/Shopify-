@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "page": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "makers": {
+      "type": "makers",
+      "settings": {}
+    }
+  },
+  "order": [
+    "page",
+    "makers"
+  ]
+}

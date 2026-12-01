@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code | escape }}">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ page_title | escape }} | North Shore Local</title><link rel="canonical" href="{{ canonical_url }}">
+{{ 'store.css' | asset_url | stylesheet_tag }}{% style %}:root{--paper:{{ settings.paper }};--ink:{{ settings.ink }};--mint:{{ settings.mint }}}{% endstyle %}<script src="{{ 'store.js' | asset_url }}" defer></script>{{ content_for_header }}</head>
+<body><a class="skip" href="#main">Skip to content</a>{% sections 'header-group' %}<main id="main" tabindex="-1">{{ content_for_layout }}</main>{% sections 'footer-group' %}</body></html>

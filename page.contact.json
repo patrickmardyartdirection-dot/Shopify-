@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "part0": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "part1": {
+      "type": "contact",
+      "settings": {}
+    }
+  },
+  "order": [
+    "part0",
+    "part1"
+  ]
+}

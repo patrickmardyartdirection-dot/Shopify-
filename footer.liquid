@@ -1,0 +1,4 @@
+<footer class="foot"><div class="wrap"><p>North Shore Local · Shop small, close to home.</p><nav class="nav" aria-label="Footer"><a href="https://northshorecdc.org/shopsmall/">North Shore CDC directory</a><a href="{{ routes.root_url }}#visit">Visit the shops</a>{% for link in section.settings.menu.links %}<a href="{{ link.url }}">{{ link.title | escape }}</a>{% endfor %}{% if section.settings.contact != blank %}<a href="{{ section.settings.contact }}">Contact</a>{% endif %}{% if section.settings.social != blank %}<a href="{{ section.settings.social }}">Social</a>{% endif %}{% for policy in shop.policies %}<a href="{{ policy.url }}">{{ policy.title | escape }}</a>{% endfor %}</nav></div></footer>
+{% schema %}
+{"name": "Global footer", "settings": [{"type": "link_list", "id": "menu", "label": "Footer menu"}, {"type": "url", "id": "contact", "label": "Contact"}, {"type": "url", "id": "social", "label": "Social"}]}
+{% endschema %}

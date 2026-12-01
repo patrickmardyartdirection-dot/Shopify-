@@ -1,0 +1,11 @@
+{
+  "sections": {
+    "part0": {
+      "type": "main-search",
+      "settings": {}
+    }
+  },
+  "order": [
+    "part0"
+  ]
+}

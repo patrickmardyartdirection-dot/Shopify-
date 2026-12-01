@@ -1,0 +1,107 @@
+{
+  "sections": {
+    "page": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "makers": {
+      "type": "makers",
+      "settings": {}
+    },
+    "visit": {
+      "type": "visit",
+      "settings": {}
+    },
+    "harbor-sweets": {
+      "type": "harbor-sweets",
+      "settings": {
+        "hours": "https://www.harborsweets.com/pages/salem-store",
+        "directions": "https://www.google.com/maps/search/?api=1&query=Harbor+Sweets+85+Leavitt+Street%2C+Salem%2C+MA",
+        "browse": "https://www.harborsweets.com/collections/sweet-sloops"
+      },
+      "blocks": {
+        "item0": {
+          "type": "pick",
+          "settings": {
+            "title": "Sweet Sloops Gift Boxes",
+            "price": "From $18.50",
+            "url": "https://www.harborsweets.com/collections/sweet-sloops/products/sweet-sloops-4000",
+            "asset": "chocolate"
+          }
+        },
+        "item1": {
+          "type": "pick",
+          "settings": {
+            "title": "Dark Chocolate Sloops Gift Box",
+            "price": "From $18.50",
+            "url": "https://www.harborsweets.com/collections/sweet-sloops/products/dark-chocolate-sloops-gift-box",
+            "asset": "dark"
+          }
+        },
+        "item2": {
+          "type": "pick",
+          "settings": {
+            "title": "Sweet Sloops Gable Box · 12 pieces",
+            "price": "$13.95",
+            "url": "https://www.harborsweets.com/collections/sweet-sloops/products/sweet-sloops-gable-box-12-pieces",
+            "asset": "gable"
+          }
+        }
+      },
+      "block_order": [
+        "item0",
+        "item1",
+        "item2"
+      ]
+    },
+    "curly-girl": {
+      "type": "curly-girl",
+      "settings": {
+        "hours": "https://curlygirlcandy.com/",
+        "directions": "https://www.google.com/maps/search/?api=1&query=Curly+Girl+Candy+Shop+140+Washington+Street%2C+Salem%2C+MA",
+        "browse": "https://curlygirlcandy.com/whats-in-store/#bulkBins"
+      },
+      "blocks": {
+        "item0": {
+          "type": "pick",
+          "settings": {
+            "title": "Gummi pizza slices",
+            "price": "In-store · bulk bin",
+            "url": "https://curlygirlcandy.com/whats-in-store/#bulkBins",
+            "asset": "pizza"
+          }
+        },
+        "item1": {
+          "type": "pick",
+          "settings": {
+            "title": "Gummy fruit salad",
+            "price": "In-store · bulk bin",
+            "url": "https://curlygirlcandy.com/whats-in-store/#bulkBins",
+            "asset": "fruit"
+          }
+        },
+        "item2": {
+          "type": "pick",
+          "settings": {
+            "title": "Boston baked beans candy",
+            "price": "In-store · bulk bin",
+            "url": "https://curlygirlcandy.com/whats-in-store/#bulkBins",
+            "asset": "beans"
+          }
+        }
+      },
+      "block_order": [
+        "item0",
+        "item1",
+        "item2"
+      ]
+    }
+  },
+  "order": [
+    "page",
+    "makers",
+    "visit",
+    "harbor-sweets",
+    "curly-girl"
+  ]
+}

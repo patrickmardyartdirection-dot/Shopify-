@@ -1,0 +1,39 @@
+[
+  {
+    "name": "theme_info",
+    "theme_name": "North Shore Local",
+    "theme_author": "North Shore Local",
+    "theme_version": "1.2.1",
+    "theme_documentation_url": "https://shopify.dev/docs/storefronts/themes",
+    "theme_support_email": "theme-support@example.com"
+  },
+  {
+    "name": "Storefront",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "sales",
+        "label": "Enable Shopify sales",
+        "default": false
+      },
+      {
+        "type": "color",
+        "id": "paper",
+        "label": "Page background",
+        "default": "#faf4e7"
+      },
+      {
+        "type": "color",
+        "id": "ink",
+        "label": "Text",
+        "default": "#173731"
+      },
+      {
+        "type": "color",
+        "id": "mint",
+        "label": "Accent",
+        "default": "#dce9de"
+      }
+    ]
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "page": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "crew": {
+      "type": "crew",
+      "settings": {}
+    }
+  },
+  "order": [
+    "page",
+    "crew"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "sections": {
+    "page": {
+      "type": "main-page",
+      "settings": {}
+    },
+    "missions": {
+      "type": "missions",
+      "settings": {}
+    }
+  },
+  "order": [
+    "page",
+    "missions"
+  ]
+}
